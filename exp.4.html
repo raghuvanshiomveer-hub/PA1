@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Room Booking Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: white;
+        }
+
+        .container {
+            width: 400px;
+            margin: 50px auto;
+            padding: 25px;
+            border: 2px solid black;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 5px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Hotel Room Booking Form</h1>
+
+    <form>
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname">
+
+        <label>Email:</label>
+        <input type="email" name="email">
+
+        <label>Phone:</label>
+        <input type="tel" name="phone">
+
+        <label>Check-in Date:</label>
+        <input type="date" name="checkin">
+
+        <label>Check-out Date:</label>
+        <input type="date" name="checkout">
+
+        <label>Room Type:</label>
+        <select name="room">
+            <option>Single Room</option>
+            <option>Double Room</option>
+            <option>Deluxe Room</option>
+            <option>Suite Room</option>
+        </select>
+
+        <label>Number of Guests:</label>
+        <input type="number" name="guests" min="1">
+
+        <label>Special Requests:</label>
+        <textarea name="requests" rows="4"></textarea>
+
+        <button type="submit">Book Now</button>
+        <button type="reset">Reset Form</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
